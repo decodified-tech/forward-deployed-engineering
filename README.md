@@ -1,40 +1,58 @@
-# Forward Deployed Engineering
-### A field guide for AI deployments
+# Forward Deployed Engineering · Zero to Production
 
-A support director asks for an AI agent to issue refunds. The operators spend most of their time finding the right policy. What should you ship first?
+**Learn to turn a customer's problem into working software.** Start with a library that lists two closing times. Finish by deciding whether a support team can safely use an AI assistant.
 
-Work through that decision from the first customer meeting to a rollback drill. You'll build a read-only policy lookup, measure where it fails, and decide whether a language model earns its place.
+[Find your starting point](START-HERE.md) · [Ten projects](projects.md) · [Real deployments and outages](cases.md) · [YouTube lessons](videos.md) · [Glossary](glossary.md)
 
-**Who this is for** · Software engineers moving into customer-facing AI work. You'll need basic Python, SQL, Git and HTTP. The lab runs offline with Python 3.10+ and synthetic data.
+A forward deployed engineer works with customers to understand a task, build a solution in their environment and measure the results. This course focuses on AI deployments. No programming experience is required to begin. The coding labs use Python 3.10+ and run locally without API keys.
 
-## Start in two commands
+## Course map
+
+Copy this checklist to your notes. Mark a lesson complete when you can do its exercise and explain the answer to someone else.
+
+### Build your first program
+
+- [ ] [00 · Files, folders and commands](00.md)
+- [ ] [01 · Python, tests and Git](01.md)
+- [ ] [02 · Tables, SQL and JSON](02.md)
+- [ ] [03 · Web requests and APIs](03.md)
+- [ ] [04 · From laptop to deployment](04.md)
+
+### Understand and evaluate AI
+
+- [ ] [05 · Math for making decisions](05.md)
+- [ ] [06 · Learning from examples](06.md)
+- [ ] [07 · How language models generate text](07.md)
+- [ ] [08 · Model selection and output contracts](08.md)
+- [ ] [09 · Retrieval and grounded answers](09.md)
+
+### Connect and operate systems
+
+- [ ] [10 · Tools, workflows and MCP](10.md)
+- [ ] [11 · Enterprise integrations](11.md)
+- [ ] [12 · Security and governance](12.md)
+- [ ] [13 · Reliability and releases](13.md)
+
+### Work with customers
+
+- [ ] [14 · Customer discovery](14.md)
+- [ ] [15 · Costs and adoption](15.md)
+- [ ] [16 · Voice and multimodal systems](16.md)
+- [ ] [17 · Capstone deployment](17.md)
+- [ ] [18 · Portfolio and interviews](18.md)
+
+## Start with the deployment challenge
+
+Already comfortable with Python and SQL? Open the [four-week field guide](field-guide.md) and use the [pilot templates](templates.md). Run these commands from the extracted folder.
 
 ```sh
+python3 workshop.py
 python3 lab.py
 python3 -m unittest -v
 ```
 
-Two retrieval strategies see the same cases. One answers more questions and makes a dangerous mistake. Find it before reading the [walkthrough](lab.md).
+The retrieval experiment answers twice as many questions after a small change. Find the new error before reading the [walkthrough](lab.md).
 
-## What does an FDE own?
+## How to read the examples
 
-A forward deployed engineer works alongside customers to understand a workflow, build software in their environment and help people adopt it. A second output is evidence the product team can reuse. [OpenAI's Dublin role](https://openai.com/careers/forward-deployed-engineer-dublin-dublin-ireland/) explicitly includes discovery, scoping, design, implementation, rollout and product feedback. That's one AI-focused example. Ask each employer who owns sales demos, production support, travel and long-term maintenance.
-
-## Suggested four-week roadmap
-
-| Week | Work with | Deliver | Ready to move on when |
-|---|---|---|---|
-| 1 · [Discover](discovery.md) | Operator and sponsor | Pilot brief and baseline query | Both can name a reason to stop |
-| 2 · [Build](engineering.md) | Platform and security leads | Data contract and working lookup | A revoked policy disappears from results |
-| 3 · [Evaluate](lab.md) | Domain reviewer | Error analysis and release decision | You can explain every wrong answer and abstention |
-| 4 · [Deploy](operations.md) | On-call engineer and manager | Runbook and decision memo | Someone else can disable the feature and verify recovery |
-
-Use the [copyable field notes](templates.md) throughout. Finish with the [portfolio and interview exercises](practice.md). Experienced engineers can start with the lab and use the table as a gap assessment.
-
-## Evidence and scope
-
-Linked sources support the specific practices beside them. The schedule, customer story, policies, prices and thresholds are teaching examples. No customer results or hiring guarantees are implied.
-
-Inspired by [Amit Shekhar's Forward Deployed Engineer Roadmap](https://github.com/amitshekhariitbhu/forward-deployed-engineer-roadmap). This independent guide uses an original case and exercises.
-
-**Contributing** · For a factual change, link a primary source and identify the claim it supports. For a lab change, include a synthetic regression case, rerun both commands and update the walkthrough. Keep customer records and credentials out of contributions.
+The exercises use fictional data. [Case studies](cases.md) separate reported events from our interpretation. [References](references.md) and [contribution guidelines](CONTRIBUTING.md) explain how to check and improve the material.

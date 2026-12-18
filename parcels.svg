@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 240" font-family="sans-serif"><title>Inspection results</title><rect width="740" height="240" fill="#f4f7fa" rx="14"/>
+<text x="18" y="52" fill="#132843" font-size="19">Correct alerts · 8</text>
+<rect x="205" y="22" width="47" height="43" rx="4" fill="#096657"/><path d="M228 22v17 M205 34h47" stroke="white" stroke-width="3"/>
+<rect x="270" y="22" width="47" height="43" rx="4" fill="#096657"/><path d="M293 22v17 M270 34h47" stroke="white" stroke-width="3"/>
+<rect x="335" y="22" width="47" height="43" rx="4" fill="#096657"/><path d="M358 22v17 M335 34h47" stroke="white" stroke-width="3"/>
+<rect x="400" y="22" width="47" height="43" rx="4" fill="#096657"/><path d="M423 22v17 M400 34h47" stroke="white" stroke-width="3"/>
+<rect x="465" y="22" width="47" height="43" rx="4" fill="#096657"/><path d="M488 22v17 M465 34h47" stroke="white" stroke-width="3"/>
+<rect x="530" y="22" width="47" height="43" rx="4" fill="#096657"/><path d="M553 22v17 M530 34h47" stroke="white" stroke-width="3"/>
+<rect x="595" y="22" width="47" height="43" rx="4" fill="#096657"/><path d="M618 22v17 M595 34h47" stroke="white" stroke-width="3"/>
+<rect x="660" y="22" width="47" height="43" rx="4" fill="#096657"/><path d="M683 22v17 M660 34h47" stroke="white" stroke-width="3"/>
+<text x="18" y="124" fill="#132843" font-size="19">Missed damage · 4</text>
+<rect x="205" y="94" width="47" height="43" rx="4" fill="#993c18"/><path d="M228 94v17 M205 106h47" stroke="white" stroke-width="3"/>
+<rect x="270" y="94" width="47" height="43" rx="4" fill="#993c18"/><path d="M293 94v17 M270 106h47" stroke="white" stroke-width="3"/>
+<rect x="335" y="94" width="47" height="43" rx="4" fill="#993c18"/><path d="M358 94v17 M335 106h47" stroke="white" stroke-width="3"/>
+<rect x="400" y="94" width="47" height="43" rx="4" fill="#993c18"/><path d="M423 94v17 M400 106h47" stroke="white" stroke-width="3"/>
+<text x="18" y="196" fill="#132843" font-size="19">False alerts · 2</text>
+<rect x="205" y="166" width="47" height="43" rx="4" fill="#364877"/><path d="M228 166v17 M205 178h47" stroke="white" stroke-width="3"/>
+<rect x="270" y="166" width="47" height="43" rx="4" fill="#364877"/><path d="M293 166v17 M270 178h47" stroke="white" stroke-width="3"/></svg>
