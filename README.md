@@ -1,3 +1,9 @@
+![Forward Deployed Engineering · Zero to Production](banner.svg)
+
+[![Course checks](https://github.com/decodified-tech/forward-deployed-engineering/actions/workflows/check.yml/badge.svg)](https://github.com/decodified-tech/forward-deployed-engineering/actions/workflows/check.yml)
+[![Code MIT](https://img.shields.io/badge/code-MIT-116456)](LICENSE)
+[![Lessons CC BY 4.0](https://img.shields.io/badge/lessons-CC_BY_4.0-214455)](LICENSE-CONTENT.md)
+
 # Forward Deployed Engineering · Zero to Production
 
 **Learn to turn a customer's problem into working software.** Start with a library that lists two closing times. Finish by deciding whether a support team can safely use an AI assistant.
@@ -6,7 +12,20 @@
 
 A forward deployed engineer works with customers to understand a task, build a solution in their environment and measure the results. This course focuses on AI deployments. No programming experience is required to begin. The coding labs use Python 3.10+ and run locally without API keys.
 
+[100-day challenge](challenge.md) · [Runnable AI labs](ai.md) · [Interactive course download](https://github.com/decodified-tech/forward-deployed-engineering/raw/refs/heads/main/docs/index.html)
+
+Open the downloaded HTML in your browser to search lessons and track progress on your device. [Hosting instructions](PUBLISH.md).
+
 ## Course map
+
+```mermaid
+flowchart LR
+    A[00–04 · Build a program] --> B[05–09 · Evaluate AI]
+    B --> C[10–13 · Integrate and monitor]
+    C --> D[14–16 · Design a pilot]
+    D --> E[17–18 · Demonstrate and defend]
+```
+
 
 Copy this checklist to your notes. Mark a lesson complete when you can do its exercise and explain the answer to someone else.
 

@@ -1,5 +1,7 @@
 # Ten projects you can build locally
 
+[Run two complete examples · Ticket routing and catalog search](ai.md)
+
 These are project briefs. Start with made-up data. Record your input, expected output, one failed test and the change that fixed it. Each checkpoint is an example acceptance test.
 
 | Project | Build | Check before moving on |

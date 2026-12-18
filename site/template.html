@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zero to Production · Decodified</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf9f3;color:#112e36;font:17px/1.62 system-ui}a{color:#096658;text-underline-offset:3px}
+header{background:#092c35;color:white;padding:18px 5%;display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+header a{color:#91f1ce;font-size:15px;font-weight:650}header a:first-child{margin-right:auto;text-decoration:none;color:white;letter-spacing:2px}
+main{display:grid;grid-template-columns:275px minmax(0,1fr);max-width:1280px;margin:auto}
+aside{position:sticky;top:0;height:100vh;overflow:auto;padding:30px 16px;border-right:1px solid #ccd9d5;background:#f0f3eb;font-size:14px}
+nav a{display:block;text-decoration:none;color:#264c4e;border-radius:6px;padding:7px 9px}nav a:hover,nav a[aria-current]{background:#d0ebde;color:#083a32}
+input[type=search]{width:100%;padding:12px;background:white;border:1px solid #abbbb4;border-radius:6px;margin:14px 0;font:inherit}
+input[type=checkbox]{accent-color:#087560;width:18px;height:18px;margin-right:10px;vertical-align:middle}
+progress{display:block;width:100%;height:9px;accent-color:#087560;margin:8px 0}
+article{padding:45px 7%;max-width:920px;overflow-wrap:anywhere}h1,h2{line-height:1.13;letter-spacing:-.035em}
+h1{font-size:clamp(32px,4vw,56px);margin:14px 0 24px}h2{margin-top:36px}img{display:block;max-width:100%;margin:24px auto}
+pre,details{background:#e8f2ec;border-radius:10px;padding:18px;overflow:auto}pre{background:#102f38;color:#e4fff7}
+table{display:block;overflow:auto;border-collapse:collapse;font-size:15px}td,th{padding:10px;border:1px solid #ccd9d5;min-width:120px;text-align:left}
+th{background:#e8f2ec}summary,label,button{cursor:pointer}button{background:#116853;color:white;padding:12px 18px;border:none;border-radius:6px;font:inherit}
+.task-list{list-style:none;padding:0}.task-list li{padding:7px 0;border-bottom:1px solid #dae3db}small{color:#466462}#menu{display:none}
+@media(max-width:760px){main{display:block}aside{position:static;height:auto;padding:14px 6%}nav,input[type=search]{display:none}aside.open nav,aside.open input{display:block}#menu{display:block;float:right;font-size:13px;padding:7px}article{padding:22px 6%}header{gap:12px}header a:first-child{width:100%}}
+</style>
+<header><a href="#README">DECODIFIED / FDE</a><a href="#START-HERE">Start here</a><a href="#challenge">100 days</a><a href="#ai">AI labs</a><a href="#cases">Cases</a></header>
+<main><aside><button id="menu" aria-expanded="false">Browse &amp; search</button><strong id="status" aria-live="polite"></strong><progress max="119"></progress>
+<small id="note">Saved in this browser</small>
+<input id="search" type="search" placeholder="Search lessons…" aria-label="Search course"><nav></nav></aside>
+<article tabindex="-1"></article></main>
+<script>
+const pages=COURSE_DATA;
+const el=s=>document.querySelector(s), article=el('article'), nav=el('nav'), storageKey='decodified.fde.v1';
+let done=new Set(), current;
+function warn(){el('#note').textContent='Storage unavailable. Progress lasts until reload.'}
+try{done=new Set(JSON.parse(localStorage.getItem(storageKey)||'[]'))}catch{warn()}
+const lessons=Object.keys(pages).filter(k=>/^\d\d$/.test(k)).sort();
+const order=['README','START-HERE','challenge',...lessons,...Object.keys(pages).filter(k=>!lessons.includes(k)&&!['README','START-HERE','challenge'].includes(k))];
+const index=order.map(k=>{
+ const template=document.createElement('template');template.innerHTML=pages[k][1];
+ return [k,template.content.textContent.toLowerCase()]
+});
+function refresh(){
+ const n=lessons.filter(k=>done.has(k)).length,d=[...done].filter(k=>k.startsWith('day')).length;
+ el('#status').textContent=n+'/19 lessons · '+d+'/100 days';el('progress').value=n+d;
+ nav.replaceChildren();
+ for(const [k,text] of index){
+ if(!text.includes(el('#search').value.trim().toLowerCase()))continue;
+ const a=document.createElement('a');a.href='#'+k;a.textContent=(done.has(k)?'✓ ':'')+(k==='README'?'Course map':pages[k][0]);
+ if(k===current)a.setAttribute('aria-current','page');nav.append(a)}
+ if(!nav.children.length)nav.textContent='No matching lessons';
+}
+function mark(k,value){
+ if(value)done.add(k);else done.delete(k);
+ try{localStorage.setItem(storageKey,JSON.stringify([...done]))}catch{warn()}
+ refresh()
+}
+function display(){
+ const key=location.hash.slice(1);current=order.includes(key)?key:'README';
+ article.innerHTML=pages[current][1];document.title=pages[current][0]+' · Decodified';
+ article.querySelectorAll('input[type=checkbox]').forEach((box,i)=>{
+ const id=current==='challenge'?'day'+(i+1):lessons[i];if(!id)return;
+ box.disabled=false;box.checked=done.has(id);box.onchange=()=>mark(id,box.checked)});
+ if(lessons.includes(current)){
+ const b=document.createElement('button');
+ function update(){b.textContent=done.has(current)?'Completed ✓ · Undo':'Mark lesson complete'}
+ b.onclick=()=>{mark(current,!done.has(current));update()};update();article.append(b)}
+ el('aside').classList.remove('open');el('#menu').setAttribute('aria-expanded','false');
+ refresh();window.scrollTo(0,0);article.focus({preventScroll:true})
+}
+el('#menu').onclick=()=>el('#menu').setAttribute('aria-expanded',el('aside').classList.toggle('open'));
+el('#search').oninput=refresh;window.onhashchange=display;display()
+</script></html>
