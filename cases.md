@@ -1,6 +1,6 @@
 # What happened in the field?
 
-Each account below comes from a participant. The questions and exercises are our own. These reports describe specific systems and periods. They cannot establish what your deployment will achieve.
+Each account below comes from a participant or a regulator. The questions and exercises are our own. These reports describe specific systems and periods. They cannot establish what your deployment will achieve.
 
 ## Financial advice · Can staff find the right information?
 
@@ -25,8 +25,6 @@ Each account below comes from a participant. The questions and exercises are our
 **Interpretation** · Small configuration edits deserve performance checks. A rule can produce the expected result and consume too much computing time.
 
 **Try it** · For [lesson 13](13.md), imagine a new ranking rule doubles CPU use but keeps returning correct documents. Compare the pilot with a control, pause expansion, restore the previous rule and verify CPU and response time recover. Record the evidence in [field notes](templates.md).
-
-[Course map](README.md)
 
 ## Healthcare · Who handles an unreadable image?
 

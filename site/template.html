@@ -55,7 +55,7 @@ function display(){
  const key=location.hash.slice(1);current=order.includes(key)?key:'README';
  article.innerHTML=pages[current][1];document.title=pages[current][0]+' · Decodified';
  article.querySelectorAll('input[type=checkbox]').forEach((box,i)=>{
- const id=current==='challenge'?'day'+(i+1):lessons[i];if(!id)return;
+ const id=current==='challenge'?'day'+(i+1):current==='README'?lessons[i]:null;if(!id)return;
  box.disabled=false;box.checked=done.has(id);box.onchange=()=>mark(id,box.checked)});
  if(lessons.includes(current)){
  const b=document.createElement('button');

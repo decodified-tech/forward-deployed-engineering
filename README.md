@@ -12,9 +12,9 @@
 
 A forward deployed engineer works with customers to understand a task, build a solution in their environment and measure the results. This course focuses on AI deployments. No programming experience is required to begin. The coding labs use Python 3.10+ and run locally without API keys.
 
-[100-day challenge](challenge.md) · [Runnable AI labs](ai.md) · [Interactive course download](https://github.com/decodified-tech/forward-deployed-engineering/raw/refs/heads/main/docs/index.html)
+[100-day challenge](challenge.md) · [Runnable AI labs](ai.md) · [Interactive course website](https://decodified-tech.github.io/forward-deployed-engineering/) · [Offline download](https://github.com/decodified-tech/forward-deployed-engineering/raw/refs/heads/main/docs/index.html)
 
-Open the downloaded HTML in your browser to search lessons and track progress on your device. [Hosting instructions](PUBLISH.md).
+Use the website, or open the downloaded HTML in your browser, to search lessons and track progress on your device. [Hosting instructions](PUBLISH.md).
 
 ## Course map
 
@@ -26,6 +26,7 @@ flowchart LR
     D --> E[17–18 · Demonstrate and defend]
 ```
 
+The five stages build on each other: write and run programs, evaluate AI, connect systems, design a pilot, then demonstrate and defend a deployment decision.
 
 Copy this checklist to your notes. Mark a lesson complete when you can do its exercise and explain the answer to someone else.
 
