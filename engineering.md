@@ -1,4 +1,4 @@
-# 2 · Build from the permission boundary inward
+# Week 2 · Build from the permission boundary inward
 
 ```mermaid
 flowchart LR
@@ -10,6 +10,8 @@ flowchart LR
   E --> G[Operator decision]
   F --> G
 ```
+
+*In plain words:* the agent's request first passes an identity and permission check. Only current policies that this session is allowed to see are searched. If the evidence is strong enough, the operator sees the excerpt and its revision; if not, they look it up by hand. Either way, a person makes the final decision.
 
 ## Contract before model choice
 
@@ -44,3 +46,5 @@ If evidence conflicts or is insufficient, return review with no answer.
 Enforce the ID allowlist in code. Even a valid ID needs a support check. Never let the prompt grant access. [Anthropic distinguishes predefined workflows from agents that choose their own steps](https://www.anthropic.com/engineering/building-effective-agents). For a fixed lookup, use a fixed sequence. For an exploratory multi-tool task, cap calls and elapsed time, scope credentials and require explicit approval before side effects.
 
 [Next · Run the evaluation](lab.md)
+
+[Field guide](field-guide.md) · [Course map](README.md)

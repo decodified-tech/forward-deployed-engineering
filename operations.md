@@ -1,4 +1,4 @@
-# 4 · Decide whether to expand
+# Week 4 · Decide whether to expand
 
 The lab alone does not justify a live pilot. The following is a proposed plan after an independent review of permissions, data handling and representative cases.
 
@@ -26,3 +26,5 @@ For budgeting, suppose 1,000 requests cost $20 in inference, $10 in infrastructu
 Practice with a simulated event. Record detection time, time to disable and proof of recovery. Have a second engineer repeat the procedure unaided.
 
 [Finish · Present your work](practice.md)
+
+[Field guide](field-guide.md) · [Course map](README.md)

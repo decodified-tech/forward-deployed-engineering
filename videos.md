@@ -25,3 +25,5 @@ Optional viewing. Each lesson includes a written alternative. Titles are shorten
 ## [08 · Model selection and output contracts](08.md)
 
 - [Let's build GPT](https://www.youtube.com/watch?v=kCc8FmEb1nY) — Andrej Karpathy · Advanced · Trace how training inputs and targets are offset.
+
+[Course map](README.md)

@@ -27,3 +27,5 @@ Label simulated outcomes clearly. Include a reproducible command, a diagram, a f
 ## Self-review
 
 Score each exercise 0 for missing, 1 for an explanation and 2 for a demonstrated result with evidence. Rework the weakest exercise. A high total cannot compensate for a permissions failure. This rubric is for practice and predicts no employer's hiring decision.
+
+[Back to the field guide](field-guide.md) · [Course map](README.md)

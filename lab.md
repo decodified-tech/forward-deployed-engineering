@@ -1,4 +1,4 @@
-# 3 · When more answers hurt
+# Week 3 · When more answers hurt
 
 Run `python3 lab.py` at the repository root. The [fixture](lab.py) contains two fictional organizations, four policies and ten labeled questions. The function assumes a trusted organization supplied by the caller. It models filtering and ranking only. It has no authentication, model calls or live data.
 
@@ -23,3 +23,5 @@ Lowering the threshold recovers “gift” and “refund”. It also routes “r
 [OpenAI's evaluation guide](https://platform.openai.com/docs/guides/evaluation-best-practices) describes task-specific tests and continuous evaluation. In a generative extension, first grade retrieval. Then give the model the correct passage directly. If it still fails, investigate interpretation or prompting. If it succeeds only with that passage, inspect ranking and context assembly.
 
 [Next · Plan a release](operations.md)
+
+[Field guide](field-guide.md) · [Course map](README.md)

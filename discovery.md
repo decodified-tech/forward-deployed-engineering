@@ -1,4 +1,4 @@
-# 1 · Turn a request into a testable pilot
+# Week 1 · Turn a request into a testable pilot
 
 Ask an operator to replay the last difficult refund using a redacted example. Mark each handoff and wait. Ask what happens when the policy is missing, who can approve exceptions and where corrections get recorded. Repeat with a different shift. A manager's estimate and a timed observation answer different questions.
 
@@ -35,3 +35,5 @@ Check uniqueness of ticket IDs before aggregating. If joining events, aggregate 
 **Exercise** · Of 200 eligible tickets, 150 have timings and 110 used the panel. Timing completeness is 75% and adoption is 55%. You cannot infer the fraction of timed tickets using the panel without the overlap. Add an event key to measure it.
 
 [Next · Build the smallest useful system](engineering.md)
+
+[Field guide](field-guide.md) · [Course map](README.md)

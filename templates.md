@@ -36,3 +36,5 @@ case_id,split,scope,question,expected_id,expected_revision,review_reason,actual_
 - [ ] Analyst reports sample sizes, incomplete observations and guardrail results.
 - [ ] Sponsor records expand, pause or retire and the next review date.
 - [ ] Product team receives a reproducible issue with customer-specific details removed.
+
+[Back to the field guide](field-guide.md) · [Course map](README.md)

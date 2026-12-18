@@ -37,3 +37,5 @@ Linked sources support the specific practices beside them. The schedule, custome
 
 
 **Contributing** · For a factual change, link a primary source and identify the claim it supports. For a lab change, include a synthetic regression case, rerun both commands and update the walkthrough. Keep customer records and credentials out of contributions.
+
+[Course map](README.md)
